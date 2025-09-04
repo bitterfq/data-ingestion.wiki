@@ -1,4 +1,4 @@
-```mermaidjs
+```mermaid
 sequenceDiagram
     participant SupplierDB as Supplier Database
     participant Airbyte
@@ -13,4 +13,5 @@ sequenceDiagram
     Topic2 ->> Spark: Notification received
     Spark ->> Raw: Read data
     Spark ->> Iceberg: Transform and load data
+
 ```
